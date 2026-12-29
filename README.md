@@ -1,130 +1,50 @@
-# Myntra Clone — White-Label Multi-Vendor E-Commerce Marketplace by Miracuves
+# Myntra Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/myntra-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/myntra-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/myntra-clone/#features)
+Myntra clone app for a multi-brand fashion store: size and color variants, photo reviews, returns, COD.
 
-**MXDemo** is a production-ready, white-label Myntra clone: a complete multi-vendor marketplace with buyer, seller, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/myntra-clone/#demo)** · **[Solution page](https://miracuves.com/myntra-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 🛍️ **See it running before you talk to anyone.** Live buyer app, seller dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/myntra-clone#demo). No sales call required.
+## Main features
 
----
+- The Variant Matrix
+- Returns and Reimbursements
+- Image-Backed Ratings
+- Wishlist and Save for Later
+- Brand Directory
+- Basket and Coupons
+- One Bag, Several Brands
+- Search and Filters
+- Quad Wallets
+- Loyalty and Referrals
+- Courier and Collections
+- Clearance and Restock
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Buyer App | [mas.mimeld.com](https://mas.mimeld.com) | Search, cart, checkout, track order, returns |
-| 🌐 Web Storefront | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full shopping experience in the browser |
-| 🏪 Seller Dashboard | [Solution page → Demo](https://miracuves.com/myntra-clone#demo) | Listings, orders, inventory, analytics, payouts |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/myntra-clone#demo) | Sellers, categories, commissions, fraud, analytics |
+| Edition | One-time price (USD) |
+|---|---|
+| Web app | $1,099 |
+| Web app with Android and iOS apps | $2,799 |
 
-Demo credentials for all environments: **[miracuves.com/myntra-clone → Demo section](https://miracuves.com/myntra-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/myntra-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Myntra Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most e-commerce scripts stop at "catalog + cart." This platform ships with the features that actually run a marketplace *business*:
+The full list is in [what's included](https://miracuves.com/myntra-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/myntra-clone/#faq).
 
-- **Multi-Vendor Commission Engine** — tiered commissions by category, seller tier, and region — same engine Amazon, Flipkart, and Meesho use for seller tiers
-- **COD + Prepaid Unified** — one checkout handles COD, prepaid, wallet, BNPL, EMI — with auto-reconciliation to bank accounts
-- **Seller-Built Storefronts** — each seller gets a customisable mini-storefront (logo, theme, banner) within your marketplace — like Flipkart Samarth or Amazon Handmade
-- **AI Catalog Moderation** — auto-flag duplicate / NSFW / counterfeit listings before they go live, with human review for appeals
-- **Native Logistics Integrations** — plug into Delhivery, Shiprocket, BlueDart, DHL, FedEx — one click for sellers, no API plumbing per carrier
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Buyer:** search & filters · wishlist · 1-tap reorder · multiple payment methods · order tracking · returns & refunds · loyalty rewards · reviews & ratings · multi-language
+## About Miracuves
 
-**Seller:** product & inventory · order management · bulk listing · promo tools · shipping rules · sales analytics · payout requests · multi-store support
-
-**Admin:** seller onboarding · category management · commission engine · dispute resolution · fraud detection · ad placement · analytics reports
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Buyer App<br/>Flutter]
-    B[Web Storefront<br/>Responsive]
-    W[Seller Dashboard]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(MongoDB/PG)]
-    G --> ES[Elasticsearch<br/>Product Search]
-    ES --> A
-    ES --> B
-    G --> PAY[Multi-Gateway]
-```
-
-**Stack:** Flutter mobile apps (Android + iOS) · Node.js or Laravel backend · MongoDB or PostgreSQL · Redis for cart & session · Elasticsearch for product search · Stripe, Razorpay, PayPal, COD support, BNPL integrations
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/myntra-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom e-commerce marketplaces run $80k–$500k and 6–14 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for seller onboarding and digital marketing.
-
-## 📚 Resources
-
-- 📖 [Myntra Clone — Full Solution Page](https://miracuves.com/myntra-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Marketplace App Cost in 2026?](https://miracuves.com/myntra-clone#features) pricing breakdown & what's included
-- 📝 [Best Myntra Clone Script in 2026](https://miracuves.com/myntra-clone#features) features, pricing & launch guide
-- 🧠 [Multi-Vendor Marketplace Economics: Commission Design](https://miracuves.com/myntra-clone#features) tiers, take rates, GMV math
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/myntra-clone#faq) every claim we make, verified
-- 💻 [Myntra Clone — Technical Stack](https://miracuves.com/myntra-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Myntra Clone — How It Works / User Flow](https://miracuves.com/myntra-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/myntra-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: myntra clone, myntra clone script, ecommerce marketplace, multi-vendor, white label marketplace, online shopping, Flutter ecommerce app, Node.js marketplace*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Myntra Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Multi-Vendor E-Commerce Marketplace
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,899
-{SLUG}            myntra-clone
-{SOLUTION_URL}    https://miracuves.com/myntra-clone/
-{VERTICAL}        ecommerce
-
-See /tmp/verticals/ecommerce.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
